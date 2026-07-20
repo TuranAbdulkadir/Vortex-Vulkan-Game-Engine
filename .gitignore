@@ -1,0 +1,7 @@
+build/
+vortex_game
+vortex_game.exe
+*.o
+.vscode/
+.idea/
+.DS_Store
